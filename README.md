@@ -7,7 +7,7 @@
 <p><samp>
 <b><a href="https://github.com/carvalhocortes">carvalhocortes@github</a></b>&nbsp;—————————————————————————————————<br>
 .&nbsp;<b>OS</b>:&nbsp;...........................&nbsp;macOS,&nbsp;Linux,&nbsp;Windows<br>
-.&nbsp;<b>Uptime</b>:&nbsp;.................&nbsp;42&nbsp;years,&nbsp;9&nbsp;months,&nbsp;28&nbsp;days<br>
+.&nbsp;<b>Uptime</b>:&nbsp;.................&nbsp;42&nbsp;years,&nbsp;9&nbsp;months,&nbsp;29&nbsp;days<br>
 .&nbsp;<b>Host</b>:&nbsp;.............................&nbsp;São&nbsp;Paulo,&nbsp;Brazil<br>
 .&nbsp;<b>Kernel</b>:&nbsp;............................&nbsp;Development&nbsp;Lead<br>
 .&nbsp;<b>IDE</b>:&nbsp;........................................&nbsp;VS&nbsp;Code<br>
@@ -23,8 +23,8 @@
 .&nbsp;<b>Website</b>:&nbsp;......................&nbsp;<a href="https://www.carvalhocortes.com.br">carvalhocortes.com.br</a><br>
 -&nbsp;<b>GitHub&nbsp;Stats</b>&nbsp;————————————————————————————————————————<br>
 .&nbsp;<b>Repos</b>:&nbsp;.&nbsp;39&nbsp;{Contributed:&nbsp;10}&nbsp;|&nbsp;<b>Stars</b>:&nbsp;............&nbsp;24<br>
-.&nbsp;<b>Commits</b>:&nbsp;.............&nbsp;1,814&nbsp;|&nbsp;<b>Followers</b>:&nbsp;........&nbsp;13<br>
-.&nbsp;<b>Lines&nbsp;of&nbsp;Code</b>:&nbsp;.&nbsp;1,230,721&nbsp;(&nbsp;1,581,034++,&nbsp;350,313--&nbsp;)
+.&nbsp;<b>Commits</b>:&nbsp;.............&nbsp;1,819&nbsp;|&nbsp;<b>Followers</b>:&nbsp;........&nbsp;13<br>
+.&nbsp;<b>Lines&nbsp;of&nbsp;Code</b>:&nbsp;.&nbsp;1,230,919&nbsp;(&nbsp;1,581,753++,&nbsp;350,834--&nbsp;)
 </samp></p>
 <br clear="left">
 
