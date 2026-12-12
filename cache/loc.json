@@ -17,12 +17,6 @@
   "del": 949,
   "total": 4
  },
- "073aa75360c2aa55135245e8137578709dd96556527f16d2d72fcece24ffad32": {
-  "add": 0,
-  "commits": 0,
-  "del": 0,
-  "total": 3
- },
  "08da6c1ca4a55ed4081008b93bc27eec5663f006d3ae10114360fb6465b719af": {
   "add": 22509,
   "commits": 62,
@@ -46,12 +40,6 @@
   "commits": 14,
   "del": 808,
   "total": 14
- },
- "2f2a7a0cf025a37fb6265433fd02d0836098366b6d7f945ba5c003de01246a8c": {
-  "add": 2148,
-  "commits": 4,
-  "del": 535,
-  "total": 33
  },
  "3236cf1bb2bee3dfaec7c42c542135a618a741aa2477b07b13dd3b5121a9bd46": {
   "add": 0,
@@ -108,10 +96,10 @@
   "total": 237
  },
  "605d9cdf20445878cc81ee624e42785f9c92e262defad9453897442e43f50312": {
-  "add": 2003,
-  "commits": 67,
-  "del": 1097,
-  "total": 67
+  "add": 2011,
+  "commits": 68,
+  "del": 1105,
+  "total": 68
  },
  "60b846b840b4da32f0c25c04de2948507bcce2237f30cfe6b7380ab325686561": {
   "add": 3020,
@@ -142,12 +130,6 @@
   "commits": 3,
   "del": 16,
   "total": 4
- },
- "82ca97e1a94e8411b884932afddf0c983c6ab788db2e484e0a56bf6b2f9521a8": {
-  "add": 125,
-  "commits": 1,
-  "del": 2,
-  "total": 159
  },
  "84878d128ec429f7683130b49d5e6633885c850276628e57ad368d757eb0f5b0": {
   "add": 1021,
@@ -197,12 +179,6 @@
   "del": 0,
   "total": 2
  },
- "b3d4188c4b3df6c9b23cd4fb4ddf70905dc08b99c13ec198956585689fc11f14": {
-  "add": 16723,
-  "commits": 9,
-  "del": 105,
-  "total": 26
- },
  "b59358f57c3bbfd586ac4111728e9e7bb3e47dbb38d34fd9667531e0343a888e": {
   "add": 380,
   "commits": 4,
@@ -238,12 +214,6 @@
   "commits": 53,
   "del": 45046,
   "total": 53
- },
- "c8bf3162bb9f1da5796b503ef7147408d598c4391c365699c74249186103b9f1": {
-  "add": 17820,
-  "commits": 49,
-  "del": 5208,
-  "total": 80
  },
  "cbd4a3c0107269a591c1c40aab4bdaaac94e0eb2365b5c8dffbefe36e4aeb3af": {
   "add": 152,
@@ -299,12 +269,6 @@
   "del": 393,
   "total": 27
  },
- "e76d17079e0641b876f36053d6d2415d4f789a108a66a173d42bae09727de4d3": {
-  "add": 0,
-  "commits": 0,
-  "del": 0,
-  "total": 8
- },
  "ea9bf45276363852cd9a249ca8d22e6b2530d1aaa19f65788b0e01d63d7d4041": {
   "add": 29125,
   "commits": 47,
@@ -328,11 +292,5 @@
   "commits": 4,
   "del": 8,
   "total": 4
- },
- "fef73f83ae80898676c5a329e5c251d7969e8818e2570b478c6ed7186c042595": {
-  "add": 274888,
-  "commits": 47,
-  "del": 2635,
-  "total": 50
  }
 }
