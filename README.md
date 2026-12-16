@@ -7,7 +7,7 @@
 <p><samp>
 <b><a href="https://github.com/carvalhocortes">carvalhocortes@github</a></b>&nbsp;—————————————————————————————————<br>
 .&nbsp;<b>OS</b>:&nbsp;...........................&nbsp;macOS,&nbsp;Linux,&nbsp;Windows<br>
-.&nbsp;<b>Uptime</b>:&nbsp;.................&nbsp;42&nbsp;years,&nbsp;10&nbsp;months,&nbsp;8&nbsp;days<br>
+.&nbsp;<b>Uptime</b>:&nbsp;.................&nbsp;42&nbsp;years,&nbsp;10&nbsp;months,&nbsp;9&nbsp;days<br>
 .&nbsp;<b>Host</b>:&nbsp;.............................&nbsp;São&nbsp;Paulo,&nbsp;Brazil<br>
 .&nbsp;<b>Kernel</b>:&nbsp;............................&nbsp;Development&nbsp;Lead<br>
 .&nbsp;<b>IDE</b>:&nbsp;........................................&nbsp;VS&nbsp;Code<br>
@@ -22,9 +22,9 @@
 .&nbsp;<b>LinkedIn</b>:&nbsp;............................&nbsp;<a href="https://www.linkedin.com/in/carvalhocortes/">carvalhocortes</a><br>
 .&nbsp;<b>Website</b>:&nbsp;......................&nbsp;<a href="https://www.carvalhocortes.com.br">carvalhocortes.com.br</a><br>
 -&nbsp;<b>GitHub&nbsp;Stats</b>&nbsp;————————————————————————————————————————<br>
-.&nbsp;<b>Repos</b>:&nbsp;.&nbsp;37&nbsp;{Contributed:&nbsp;9}&nbsp;|&nbsp;<b>Stars</b>:&nbsp;............&nbsp;23<br>
-.&nbsp;<b>Commits</b>:&nbsp;.............&nbsp;1,913&nbsp;|&nbsp;<b>Followers</b>:&nbsp;........&nbsp;13<br>
-.&nbsp;<b>Lines&nbsp;of&nbsp;Code</b>:&nbsp;...&nbsp;977,956&nbsp;(&nbsp;1,330,435++,&nbsp;352,479--&nbsp;)
+.&nbsp;<b>Repos</b>:&nbsp;.&nbsp;37&nbsp;{Contributed:&nbsp;10}&nbsp;|&nbsp;<b>Stars</b>:&nbsp;............&nbsp;23<br>
+.&nbsp;<b>Commits</b>:&nbsp;.............&nbsp;1,942&nbsp;|&nbsp;<b>Followers</b>:&nbsp;........&nbsp;13<br>
+.&nbsp;<b>Lines&nbsp;of&nbsp;Code</b>:&nbsp;...&nbsp;979,212&nbsp;(&nbsp;1,332,090++,&nbsp;352,878--&nbsp;)
 </samp></p>
 <br clear="left">
 
