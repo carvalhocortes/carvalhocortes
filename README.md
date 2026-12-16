@@ -23,8 +23,8 @@
 .&nbsp;<b>Website</b>:&nbsp;......................&nbsp;<a href="https://www.carvalhocortes.com.br">carvalhocortes.com.br</a><br>
 -&nbsp;<b>GitHub&nbsp;Stats</b>&nbsp;————————————————————————————————————————<br>
 .&nbsp;<b>Repos</b>:&nbsp;.&nbsp;37&nbsp;{Contributed:&nbsp;10}&nbsp;|&nbsp;<b>Stars</b>:&nbsp;............&nbsp;23<br>
-.&nbsp;<b>Commits</b>:&nbsp;.............&nbsp;1,942&nbsp;|&nbsp;<b>Followers</b>:&nbsp;........&nbsp;13<br>
-.&nbsp;<b>Lines&nbsp;of&nbsp;Code</b>:&nbsp;...&nbsp;979,212&nbsp;(&nbsp;1,332,090++,&nbsp;352,878--&nbsp;)
+.&nbsp;<b>Commits</b>:&nbsp;.............&nbsp;1,946&nbsp;|&nbsp;<b>Followers</b>:&nbsp;........&nbsp;13<br>
+.&nbsp;<b>Lines&nbsp;of&nbsp;Code</b>:&nbsp;...&nbsp;979,234&nbsp;(&nbsp;1,332,127++,&nbsp;352,893--&nbsp;)
 </samp></p>
 <br clear="left">
 
